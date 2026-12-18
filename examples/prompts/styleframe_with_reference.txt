@@ -1,0 +1,5 @@
+Image 1 is a gray 3D layout of a city seen from a drone. Image 2 is only a style reference.
+
+Repaint image 1 in the visual style of image 2. Keep the composition, camera, lens, perspective and every edge of image 1 exactly where they are. Each gray box becomes a building of exactly that footprint and height. Add nothing, remove nothing.
+
+Take from image 2 only its look: palette, light, rendering technique, materials and mood. Do not copy its objects, buildings, signs, characters, text or layout. No readable text, no logos, no watermarks, no UI.

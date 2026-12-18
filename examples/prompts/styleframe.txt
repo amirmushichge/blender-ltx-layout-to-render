@@ -1,0 +1,5 @@
+Image 1 is a gray 3D layout of a city seen from a drone. Repaint it as a real aerial photograph of an original modern city at golden hour.
+
+Keep the composition, camera, lens, perspective and every edge exactly where they are. Each gray box becomes a real building of exactly that footprint and height. Change materials, light and atmosphere only; add nothing, remove nothing.
+
+Downtown towers in blue-green glass and pale stone, lower blocks in warm brick and plaster with rooftop details, streets with cars and trees, low warm sun from the left, long soft shadows, light haze far away, clear sky. Sharp, real photography. No text, no logos, no watermarks.

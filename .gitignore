@@ -1,0 +1,7 @@
+layout/
+out/
+*.blend
+*.blend1
+styleframe*.png
+__pycache__/
+.env
